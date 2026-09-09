@@ -1,0 +1,1009 @@
+[
+     {
+          "Id": "68ab797982a9ca8f5a4fa6b1ccf351efc988a7ac2e4d02485f248179f08bf02e",
+          "Digest": "sha256:b31d3572e1a67c5c5f45bed4fc10297519fa7ee7f94b400a1528f1d2555f8248",
+          "RepoTags": [
+               "docker.io/cneuromod/cneuromax:gen_transfer"
+          ],
+          "RepoDigests": [
+               "docker.io/cneuromod/cneuromax@sha256:b31d3572e1a67c5c5f45bed4fc10297519fa7ee7f94b400a1528f1d2555f8248"
+          ],
+          "Parent": "",
+          "Comment": "",
+          "Created": "2024-01-26T20:12:25.605884236Z",
+          "Config": {
+               "ExposedPorts": {
+                    "6006/tcp": {},
+                    "8888/tcp": {}
+               },
+               "Env": [
+                    "PATH=/usr/local/lib/python3.10/dist-packages/torch_tensorrt/bin:/usr/local/mpi/bin:/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/ucx/bin:/opt/tensorrt/bin",
+                    "CUDA_VERSION=12.3.2.001",
+                    "CUDA_DRIVER_VERSION=545.23.08",
+                    "CUDA_CACHE_DISABLE=1",
+                    "NVIDIA_REQUIRE_JETPACK_HOST_MOUNTS=",
+                    "_CUDA_COMPAT_PATH=/usr/local/cuda/compat",
+                    "ENV=/etc/shinit_v2",
+                    "BASH_ENV=/etc/bash.bashrc",
+                    "SHELL=/bin/bash",
+                    "NVIDIA_REQUIRE_CUDA=cuda>=9.0",
+                    "NCCL_VERSION=2.19.3",
+                    "CUBLAS_VERSION=12.3.4.1",
+                    "CUFFT_VERSION=11.0.12.1",
+                    "CURAND_VERSION=10.3.4.107",
+                    "CUSPARSE_VERSION=12.2.0.103",
+                    "CUSOLVER_VERSION=11.5.4.101",
+                    "CUTENSOR_VERSION=1.7.0.1",
+                    "NPP_VERSION=12.2.3.2",
+                    "NVJPEG_VERSION=12.3.0.81",
+                    "CUDNN_VERSION=8.9.7.29+cuda12.2",
+                    "TRT_VERSION=8.6.1.6+cuda12.0.1.011",
+                    "TRTOSS_VERSION=23.11",
+                    "NSIGHT_SYSTEMS_VERSION=2023.4.1.97",
+                    "NSIGHT_COMPUTE_VERSION=2023.3.1.1",
+                    "DALI_VERSION=1.32.0",
+                    "DALI_BUILD=10610166",
+                    "POLYGRAPHY_VERSION=0.49.1",
+                    "TRANSFORMER_ENGINE_VERSION=1.1",
+                    "LD_LIBRARY_PATH=/usr/local/lib/python3.10/dist-packages/torch/lib:/usr/local/lib/python3.10/dist-packages/torch_tensorrt/lib:/usr/local/cuda/compat/lib:/usr/local/nvidia/lib:/usr/local/nvidia/lib64",
+                    "NVIDIA_VISIBLE_DEVICES=all",
+                    "NVIDIA_DRIVER_CAPABILITIES=compute,utility,video",
+                    "NVIDIA_PRODUCT_NAME=PyTorch",
+                    "GDRCOPY_VERSION=2.3",
+                    "HPCX_VERSION=2.16rc4",
+                    "MOFED_VERSION=5.4-rdmacore39.0",
+                    "OPENUCX_VERSION=1.15.0",
+                    "OPENMPI_VERSION=4.1.5rc2",
+                    "RDMACORE_VERSION=39.0",
+                    "OPAL_PREFIX=/opt/hpcx/ompi",
+                    "OMPI_MCA_coll_hcoll_enable=0",
+                    "LIBRARY_PATH=/usr/local/cuda/lib64/stubs:",
+                    "PYTORCH_BUILD_VERSION=2.2.0a0+81ea7a4",
+                    "PYTORCH_VERSION=2.2.0a0+81ea7a4",
+                    "PYTORCH_BUILD_NUMBER=0",
+                    "NVIDIA_PYTORCH_VERSION=23.12",
+                    "PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION=python",
+                    "PYTHONIOENCODING=utf-8",
+                    "LC_ALL=C.UTF-8",
+                    "PIP_DEFAULT_TIMEOUT=100",
+                    "NVM_DIR=/usr/local/nvm",
+                    "JUPYTER_PORT=8888",
+                    "TENSORBOARD_PORT=6006",
+                    "UCC_CL_BASIC_TLS=^sharp",
+                    "TORCH_CUDA_ARCH_LIST=5.2 6.0 6.1 7.0 7.2 7.5 8.0 8.6 8.7 9.0+PTX",
+                    "PYTORCH_HOME=/opt/pytorch/pytorch",
+                    "CUDA_HOME=/usr/local/cuda",
+                    "TORCH_ALLOW_TF32_CUBLAS_OVERRIDE=1",
+                    "USE_EXPERIMENTAL_CUDNN_V8_API=1",
+                    "COCOAPI_VERSION=2.0+nv0.8.0",
+                    "TORCH_CUDNN_V8_API_ENABLED=1",
+                    "CUDA_MODULE_LOADING=LAZY",
+                    "NVIDIA_BUILD_ID=76438008",
+                    "PYTHONPYCACHEPREFIX=/.cache/python/",
+                    "SETUPTOOLS_USE_DISTUTILS=local"
+               ],
+               "Entrypoint": [
+                    "/opt/nvidia/nvidia_entrypoint.sh"
+               ],
+               "WorkingDir": "/workspace",
+               "Labels": {
+                    "com.nvidia.build.id": "76438008",
+                    "com.nvidia.build.ref": "b3f725706edbd7cc21a22384237d38b257704796",
+                    "com.nvidia.cublas.version": "12.3.4.1",
+                    "com.nvidia.cuda.version": "9.0",
+                    "com.nvidia.cudnn.version": "8.9.7.29+cuda12.2",
+                    "com.nvidia.cufft.version": "11.0.12.1",
+                    "com.nvidia.curand.version": "10.3.4.107",
+                    "com.nvidia.cusolver.version": "11.5.4.101",
+                    "com.nvidia.cusparse.version": "12.2.0.103",
+                    "com.nvidia.cutensor.version": "1.7.0.1",
+                    "com.nvidia.nccl.version": "2.19.3",
+                    "com.nvidia.npp.version": "12.2.3.2",
+                    "com.nvidia.nsightcompute.version": "2023.3.1.1",
+                    "com.nvidia.nsightsystems.version": "2023.4.1.97",
+                    "com.nvidia.nvjpeg.version": "12.3.0.81",
+                    "com.nvidia.pytorch.version": "2.2.0a0+81ea7a4",
+                    "com.nvidia.tensorrt.version": "8.6.1.6+cuda12.0.1.011",
+                    "com.nvidia.tensorrtoss.version": "23.11",
+                    "com.nvidia.volumes.needed": "nvidia_driver",
+                    "io.buildah.version": "1.31.2",
+                    "org.opencontainers.image.ref.name": "ubuntu",
+                    "org.opencontainers.image.version": "22.04"
+               }
+          },
+          "Version": "",
+          "Author": "",
+          "Architecture": "amd64",
+          "Os": "linux",
+          "Size": 24028886256,
+          "VirtualSize": 24028886256,
+          "GraphDriver": {
+               "Name": "overlay",
+               "Data": {
+                    "LowerDir": "/home/max/.local/share/containers/storage/overlay/6fcac8c18e7fb487b020f4f670d66ba5dc47ebac4e5e2b0b421297fdd697df16/diff:/home/max/.local/share/containers/storage/overlay/2b0564b8f494a6ca00fd88bea5cdc0e32b5f42968d488d1a48a1e5fbdaf558b8/diff:/home/max/.local/share/containers/storage/overlay/245ad01551f99b12e4181a199304d81e2ce370e250033d79761a4b6b325bc370/diff:/home/max/.local/share/containers/storage/overlay/c279c2db77745c6b4220ec02cb52439728a7f057a76a533163a866d56b73c613/diff:/home/max/.local/share/containers/storage/overlay/a701e72c4861c7458ee273a7bcc40330a2a0c1886c428ddb27f3921f022e9c43/diff:/home/max/.local/share/containers/storage/overlay/ad1fb814da998577dbc76ccd851323dbe6861affcbfd63e040686697b832b981/diff:/home/max/.local/share/containers/storage/overlay/27950482e6bd6119d889d9a7ce94b531630405b880088d7a2c0d17368f93c821/diff:/home/max/.local/share/containers/storage/overlay/3290f2d0e6140e8f8688bf3408e354974624f3489acf458277a531b2f2e83d79/diff:/home/max/.local/share/containers/storage/overlay/8ee9c7623feba9ab5519d2e482c953e3c6a317549403780ca1d1fe55ca0cb9e5/diff:/home/max/.local/share/containers/storage/overlay/f766989a0457031c28988ac4c3593a4d00b424d6a4458e8e5125a4f5ba10c029/diff:/home/max/.local/share/containers/storage/overlay/b4b01f58467c126e4aee8d37b88fd43e91b95cb57a18e02dd958c8432bf6718a/diff:/home/max/.local/share/containers/storage/overlay/8bba7bd15d8fb6b8176c9fbe5fe36eb7a78e0db03e91d91009332083965c4a0b/diff:/home/max/.local/share/containers/storage/overlay/846433676c7299a4f1a3b83e5a2370483dbb9057cfb55fb410a18186d7bbd5bd/diff:/home/max/.local/share/containers/storage/overlay/e0b8d729ab62c7c2ddd922ca91b2568a31c68cefd9deed2a17f93fe07293af65/diff:/home/max/.local/share/containers/storage/overlay/c64ca3fc2c9221a61fc9e515421462cb951387a0ee37991a3882cd71b43362b9/diff:/home/max/.local/share/containers/storage/overlay/57110db3f7d6548ae4c5549a9fa5925eae28bfb84bb5028b80eb48a88510a655/diff:/home/max/.local/share/containers/storage/overlay/77e498ddc87dc6842c538cc02d08edaa97f1eaf518dc185466fa19ae15914ef4/diff:/home/max/.local/share/containers/storage/overlay/7dd796629291a5524a84ca10e514595cd18bfc08e211b7c816fa60d50ae4ea4c/diff:/home/max/.local/share/containers/storage/overlay/27c2aca14619548c95d3875aee4511d20120d7079a8d74b0aff7acd8f54f3603/diff:/home/max/.local/share/containers/storage/overlay/1ee1c6f4fcd5edf8025e2e8799023f7c772522f36580f99335a5846f79dd3c2c/diff:/home/max/.local/share/containers/storage/overlay/eb84b98045ef36c2387743080b143967766f81c45261b020a0a6c90caf70d9f2/diff:/home/max/.local/share/containers/storage/overlay/7e9f96758c6eb2d723abfe79c75b6ae3f7863c70067fb07dda24c32de52e7063/diff:/home/max/.local/share/containers/storage/overlay/1351666cf83b5adfdf1004e6ee7807708828fbaaa16976c798cb983a7d21c001/diff:/home/max/.local/share/containers/storage/overlay/c82d826d7edbaba53388a2cdd96482e35f94dcfc49fd847df8706d02e3ef1dab/diff:/home/max/.local/share/containers/storage/overlay/4c2a08f4b2ecbed26ba97648a81c7ddf4d77723e3e5b5bc310e5989a02aa2076/diff:/home/max/.local/share/containers/storage/overlay/0d0a3525e9f274875d832d04af3bbcb6ecec49b6662563085a0a6db6b3bb0db7/diff:/home/max/.local/share/containers/storage/overlay/0515544dcb159cf9e5704e6d813567820689527ad14057d29c7f8276350624a4/diff:/home/max/.local/share/containers/storage/overlay/1b3033a9c333b706f8e1784b6bdc77d77c1e81515d789f2c39b29c7a2c43e4c5/diff:/home/max/.local/share/containers/storage/overlay/841c9c2cf8f764766d3e3046f1cf4cf99e53c881dc71120f7a5075232a045775/diff:/home/max/.local/share/containers/storage/overlay/bb329701bb7d1ed3f97c7805757cc80abdc1b7f37f6de1c48462f4730e19f68a/diff:/home/max/.local/share/containers/storage/overlay/a0f07a6cf80a1bfc1299dcdcd6fed2dcf93c06c55d68a77a3e2dd21412036616/diff:/home/max/.local/share/containers/storage/overlay/9a4fd0d382996e5e46489baba58eaa1cbf26f656b7e229b9022c1ea93193f999/diff:/home/max/.local/share/containers/storage/overlay/31e17d9b94958d21fb45af4f9b94ca41fd30841ae30d6e79e7e4276ddd4cd04d/diff:/home/max/.local/share/containers/storage/overlay/37fe406c90c5c54180e3d6b10aaeffe5095d5b5f95fcbcc628c75678daf63aae/diff:/home/max/.local/share/containers/storage/overlay/a216dd5ccfaba5e866705fe6c3add2b8cdf76248d432f933dc5cb50a49696392/diff:/home/max/.local/share/containers/storage/overlay/6fe082491342493c2b34c41f5fd4f3413e77f87eb841463062cb513de13e67a1/diff:/home/max/.local/share/containers/storage/overlay/4e1d912493b4496000d863b04cb8dce461029d93484ebf92702a4dbaf7550fbd/diff:/home/max/.local/share/containers/storage/overlay/8da9b884cf8105c710e4a602aaf0799e0f16e6917b41024b2ccf0b041db215b4/diff:/home/max/.local/share/containers/storage/overlay/6dac4d90ace226e811f2ccb59b0b8d1d0ff623c1eb8e48a015bb3ba697912bb1/diff:/home/max/.local/share/containers/storage/overlay/a194b079732ec380c1cc81eacb93454b2600b55dda8c4b4ac18b7a60eaedb488/diff:/home/max/.local/share/containers/storage/overlay/5c0768991e2966d4a5d3bbe243132a54abed025d71159fef98a5bcb01b29fc90/diff:/home/max/.local/share/containers/storage/overlay/93b51ab76e5c480b166ba1e621db8b8f7e4dd63a290d373e745dc5dab7a9b506/diff:/home/max/.local/share/containers/storage/overlay/d7502c9a9efa7a17ec6379096b2382085fd5a4dd5d8e456f13971b61165447ae/diff:/home/max/.local/share/containers/storage/overlay/7d43fe5ba1153eb41e48716ce59d307bbf57cb82e621ad1c94b46434a140a272/diff:/home/max/.local/share/containers/storage/overlay/a4a272c5fc56d6755c4f4c3626f87668fa24a94285c8b82b532db333390d2e50/diff:/home/max/.local/share/containers/storage/overlay/ef81bf4ce966c4936a4167ebeb3a4d8ee6c3eaefbe9b451a233776c49fb19759/diff:/home/max/.local/share/containers/storage/overlay/745f919b5ac702f97707dde72f2f06c9da243614939bff97f8d42d6424dee360/diff:/home/max/.local/share/containers/storage/overlay/2583725c54b1983c51fa640cf52b36990eb90f5522282bae990f3c32b8c64b4c/diff:/home/max/.local/share/containers/storage/overlay/e943d256a8e06938dd2d16e4241b823208a2c13d6bcd1a8c3521b39eca15358e/diff:/home/max/.local/share/containers/storage/overlay/e48761c587e6fac795f9c34772112ed3f45ba08281d9604be505ec7cb87cf940/diff:/home/max/.local/share/containers/storage/overlay/e23cd8ea25015c13c519c2003ed765bffb65caf660cbd709b329d1056725295e/diff:/home/max/.local/share/containers/storage/overlay/e7ad7a6d8b342c00084aa62b99711fff85b0d32a8d418a93923683a18b731231/diff:/home/max/.local/share/containers/storage/overlay/d9147abccb562f89ba60296c9d3d28611336cb9654b839dffb4cb8d65e27d5e4/diff:/home/max/.local/share/containers/storage/overlay/862182eb4345f2ffa63a9260ecc7897f2ec9113dbc37ffa8476382d864d9e4ca/diff:/home/max/.local/share/containers/storage/overlay/152b3ef4adeb6388228fe42c0e807dc90b45b916c45fe40fd5cd4244a457be79/diff:/home/max/.local/share/containers/storage/overlay/8ceb9643fb36a8ac65882c07e7b2fff9fd117673d6784221a83d3ad076a9733e/diff",
+                    "UpperDir": "/home/max/.local/share/containers/storage/overlay/329eeba1dc87af1d6da7a4009cc1f626b409a69932cac47b9b25629a4f154bb2/diff",
+                    "WorkDir": "/home/max/.local/share/containers/storage/overlay/329eeba1dc87af1d6da7a4009cc1f626b409a69932cac47b9b25629a4f154bb2/work"
+               }
+          },
+          "RootFS": {
+               "Type": "layers",
+               "Layers": [
+                    "sha256:8ceb9643fb36a8ac65882c07e7b2fff9fd117673d6784221a83d3ad076a9733e",
+                    "sha256:b5724c8b6acf9860372dcfe573550e21990ba7de807a7810a02d49349e684556",
+                    "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+                    "sha256:c5c5573a8f787f8b6f71ee8845a1b1635ebb8c5e0d968bb16f3797b5420850d3",
+                    "sha256:81548b127d5e34a2dff0311f92ca3788f20d2a5a65255c40183fcde64d4db7d6",
+                    "sha256:bb668f86ed90962ce0481ddd48bb907dd86da79b705c81f0e649f47c0d85a35e",
+                    "sha256:2a1ce8564d505cdbfeabe384dd9c6ed5bbd086937aa5e12944effa3aa9bab731",
+                    "sha256:46cab564457586fdf6c2a599499edb00f6a3d004dcced4e5f4db0e4199252ff3",
+                    "sha256:4eae81cdb8a08f1be18623cb3ea8e2a8b4c1cdd2ece62d5c632d46bc44b27a64",
+                    "sha256:9a1417c6f900b15d700e7040ad6a0056178e9ae829dfef9d216d14e213d0c52a",
+                    "sha256:920806e544250cf4c73ea295b4e4863b03cc7aa29d3cdfbd4ae36f258960d081",
+                    "sha256:f34599c4bdc911393f8e5ea8662e7239f748b85d473411875ddebe82126cc9fd",
+                    "sha256:fcdd798da1a0aa670cd96e8889c77f9fbe0921575ed4b3f0f50e58c1288fd7f0",
+                    "sha256:b53d2f12a1c2553a60558da0e0584a48d833a9110ff45831d215df6dbbcf4b05",
+                    "sha256:b1ebb1d479d5e049d2063bb089f3075fc33fd16ccf59928512e404d09cd50b1b",
+                    "sha256:b3e939e6c8e0c554109a8b81f14685f20eac82433be2cfc75855fc18f9299716",
+                    "sha256:9eda4edc1633cefc50303bf839b47708c2c9cb3f9480e7d4a4729b6de26d8557",
+                    "sha256:61bde7459fb89998702bcab0c86c9bc64eb7bbdbd8a857b05e1f9d4ae4a8378f",
+                    "sha256:7a857f78ec6679aae5a02c36667c48147dc7987ba68efbae791cf134dfd574b8",
+                    "sha256:dad4a256c52f5c7e1a0752df9dba3b247d217e22f7583516c4e882b15226405d",
+                    "sha256:cba65eb74a107d904b9263de5c76799b1a5fa775c8090a74349d3c1cc65b1534",
+                    "sha256:c946ecdb71868a52be2dcaf53b5ff7d0c57ccbdf0dad264871375b55ceb48a0a",
+                    "sha256:ca21ce5ec5421cdc570246290a4dfa64c775e80812fea82590aefa1b646aea9f",
+                    "sha256:052c1bbe21365e691e416b4f718cf50895e81f0c15e303ff12172b1ca8bb6933",
+                    "sha256:269ce350b6879e341ab7bda6bae27b27e2d24c84423438787c7f66907a310b45",
+                    "sha256:5bc31c9110dcdf29304ec43e0b67cec6e61b561bf1acbde5038843d099200854",
+                    "sha256:cab94ce2e4f8477cf0619edd6179e3e04599904b17fb8cddd9597b5eb60ce811",
+                    "sha256:3a1441d4132289f8019b09d5919a8dc93507350a33e49b5925b4e808385a2aaf",
+                    "sha256:de619441e172cf81b3c4370608d995203cf5e13d291326e80d54c0dacc91a544",
+                    "sha256:9f52ed62cb9b6a7766e1635ed24de2372afde55843adff5af602e460f1c71cb6",
+                    "sha256:e6bb64dae3b9971b4d78452b7a3bc50aa92ace7dffad69eeddc4162d0339dc33",
+                    "sha256:6a31a6e8e18ef831414737af70ed695c15f9347a5b4eefcf60552e2177928008",
+                    "sha256:3b318b0ad8c5bc017fc73cff571b57e92018e22a9634e70d341031ca560bd3a3",
+                    "sha256:9b157dc3182264aaac8150c04813a8257ea4ceb3e83b16df999c45378d5f93ae",
+                    "sha256:b335cd9dc845754c7dbdf2e035105cae785eaedff09e02b9e8197542919e92d4",
+                    "sha256:6a8771b4858c731a39c6ff61ce39571cd24f592fd82b493a550c053fc71e65f3",
+                    "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+                    "sha256:db01a0126c98f54ce69513925b864ce1d2aeb57e57a51c847e3058063d24fe1b",
+                    "sha256:5b45d2b43e5a20625bb1c05dc128b11931bb6f588361324b88ca7e15d8a2bb24",
+                    "sha256:a7e3db49e47c4e14dfb6c335cb57c9fc2d42317d8a7857b4e0de3dbdea127ad6",
+                    "sha256:10fda3f573fd63f1b34ef69c688db11e4a3247a12ec81c23e9d72478bf2f8199",
+                    "sha256:d9284b5c60d02e27aeadf242398d705fe1bd5ea89d4010629d24623fa20ca5e1",
+                    "sha256:14ff54f6d038c0350b3fcf9a1c605c6b38337b22392bd86b850dfbde78795b5d",
+                    "sha256:ac52388647674b38379bcbc0784a26f052c5ed4fab671cd7dfdcf8ac71e847cf",
+                    "sha256:51d9d41b5bf75dbc949348ae2208cb6dca464f39f20a67ec799b4ca8686bd54d",
+                    "sha256:56516890015ad16d053d6e1e5c55d9d7b7b92fdf1fd4e6f7aa91809a52b0a069",
+                    "sha256:517a3a512c868f98b18ea8ddc1b3c398d83189ba78ee080af5de57b36353a925",
+                    "sha256:78d3220ff6263a38eb18e43c4d358b00c316bf4f4733d52e22ee4fda8906f630",
+                    "sha256:78d74b1505f673f12508a48841cc02a94d1cf20eae04f69a54c8155da2a0dd1b",
+                    "sha256:b3dc47f57c3222ef22e4ac57121c592e884b22becfdd09f60679426eda9cab27",
+                    "sha256:d4489fb4b19ddfe971fb4786782babb938882510cf63bd75c533d683b6380a4a",
+                    "sha256:0572b50da2574b53ffbc94725b8a026719e06216bb1a2c7d70a1b3126cfa64e6",
+                    "sha256:ace3cbb895ef4032445385b11c353163398ee804439df734c07c50e46a66bacf",
+                    "sha256:e4e8866d787c28a57076d2e267a94ca94902fb3fc7e66b76b3a590803156533d",
+                    "sha256:7c3e1a941415207e94b5a246629c7d368e0f5ae8dda1b61894eaf98243bdc4ca",
+                    "sha256:3eb0456cbaa8ca822c9a47f750b64b31a9ac9cae88aa537a7b55e5f71ba05214",
+                    "sha256:851180809a06501ef5691ccf676be2d9596502da5de0694e0506cba63893eb57"
+               ]
+          },
+          "Labels": {
+               "com.nvidia.build.id": "76438008",
+               "com.nvidia.build.ref": "b3f725706edbd7cc21a22384237d38b257704796",
+               "com.nvidia.cublas.version": "12.3.4.1",
+               "com.nvidia.cuda.version": "9.0",
+               "com.nvidia.cudnn.version": "8.9.7.29+cuda12.2",
+               "com.nvidia.cufft.version": "11.0.12.1",
+               "com.nvidia.curand.version": "10.3.4.107",
+               "com.nvidia.cusolver.version": "11.5.4.101",
+               "com.nvidia.cusparse.version": "12.2.0.103",
+               "com.nvidia.cutensor.version": "1.7.0.1",
+               "com.nvidia.nccl.version": "2.19.3",
+               "com.nvidia.npp.version": "12.2.3.2",
+               "com.nvidia.nsightcompute.version": "2023.3.1.1",
+               "com.nvidia.nsightsystems.version": "2023.4.1.97",
+               "com.nvidia.nvjpeg.version": "12.3.0.81",
+               "com.nvidia.pytorch.version": "2.2.0a0+81ea7a4",
+               "com.nvidia.tensorrt.version": "8.6.1.6+cuda12.0.1.011",
+               "com.nvidia.tensorrtoss.version": "23.11",
+               "com.nvidia.volumes.needed": "nvidia_driver",
+               "io.buildah.version": "1.31.2",
+               "org.opencontainers.image.ref.name": "ubuntu",
+               "org.opencontainers.image.version": "22.04"
+          },
+          "Annotations": {
+               "org.opencontainers.image.base.digest": "sha256:4b75214bae1813ec922321b978471a77d8fe11bfb6f877cd07c041edc81141ca",
+               "org.opencontainers.image.base.name": "nvcr.io/nvidia/pytorch:23.12-py3"
+          },
+          "ManifestType": "application/vnd.oci.image.manifest.v1+json",
+          "User": "",
+          "History": [
+               {
+                    "created": "2023-12-01T07:49:48.303109678Z",
+                    "created_by": "/bin/sh -c #(nop)  ARG RELEASE",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-01T07:49:48.361266157Z",
+                    "created_by": "/bin/sh -c #(nop)  ARG LAUNCHPAD_BUILD_ARCH",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-01T07:49:48.422844867Z",
+                    "created_by": "/bin/sh -c #(nop)  LABEL org.opencontainers.image.ref.name=ubuntu",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-01T07:49:48.47184759Z",
+                    "created_by": "/bin/sh -c #(nop)  LABEL org.opencontainers.image.version=22.04",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-01T07:49:50.128319304Z",
+                    "created_by": "/bin/sh -c #(nop) ADD file:36d444e2cede3abe58191dcf28890b874c0908f5259bf7e8855338555701c4c5 in / "
+               },
+               {
+                    "created": "2023-12-01T07:49:50.47166003Z",
+                    "created_by": "/bin/sh -c #(nop)  CMD [\"/bin/bash\"]",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:28:09.882755851Z",
+                    "created_by": "RUN /bin/sh -c export DEBIAN_FRONTEND=noninteractive  && apt-get update  && apt-get install -y --no-install-recommends         apt-utils         build-essential         ca-certificates         curl         libncurses5         libncursesw5         patch         wget         rsync         unzip         jq         gnupg         libtcmalloc-minimal4 # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T20:28:09.986331547Z",
+                    "created_by": "ARG CUDA_VERSION",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:28:09.986331547Z",
+                    "created_by": "ARG CUDA_DRIVER_VERSION",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:28:09.986331547Z",
+                    "created_by": "ARG JETPACK_HOST_MOUNTS",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:28:09.986331547Z",
+                    "created_by": "ENV CUDA_VERSION=12.3.2.001 CUDA_DRIVER_VERSION=545.23.08 CUDA_CACHE_DISABLE=1 NVIDIA_REQUIRE_JETPACK_HOST_MOUNTS=",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:28:09.986331547Z",
+                    "created_by": "RUN |3 CUDA_VERSION=12.3.2.001 CUDA_DRIVER_VERSION=545.23.08 JETPACK_HOST_MOUNTS= /bin/sh -c if [ -n \"${JETPACK_HOST_MOUNTS}\" ]; then        echo \"/usr/lib/aarch64-linux-gnu/tegra\" > /etc/ld.so.conf.d/nvidia-tegra.conf     && echo \"/usr/lib/aarch64-linux-gnu/tegra-egl\" >> /etc/ld.so.conf.d/nvidia-tegra.conf;     fi # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T20:28:23.824624672Z",
+                    "created_by": "RUN |3 CUDA_VERSION=12.3.2.001 CUDA_DRIVER_VERSION=545.23.08 JETPACK_HOST_MOUNTS= /bin/sh -c /nvidia/build-scripts/installCUDA.sh # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T20:28:23.914769931Z",
+                    "created_by": "RUN |3 CUDA_VERSION=12.3.2.001 CUDA_DRIVER_VERSION=545.23.08 JETPACK_HOST_MOUNTS= /bin/sh -c cp -vprd /nvidia/. /  &&  patch -p0 < /etc/startup_scripts.patch  &&  rm -f /etc/startup_scripts.patch # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T20:28:23.914769931Z",
+                    "created_by": "ENV _CUDA_COMPAT_PATH=/usr/local/cuda/compat ENV=/etc/shinit_v2 BASH_ENV=/etc/bash.bashrc SHELL=/bin/bash NVIDIA_REQUIRE_CUDA=cuda>=9.0",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:28:23.914769931Z",
+                    "created_by": "LABEL com.nvidia.volumes.needed=nvidia_driver com.nvidia.cuda.version=9.0",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:28:23.914769931Z",
+                    "created_by": "ARG NCCL_VERSION",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:28:23.914769931Z",
+                    "created_by": "ARG CUBLAS_VERSION",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:28:23.914769931Z",
+                    "created_by": "ARG CUFFT_VERSION",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:28:23.914769931Z",
+                    "created_by": "ARG CURAND_VERSION",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:28:23.914769931Z",
+                    "created_by": "ARG CUSPARSE_VERSION",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:28:23.914769931Z",
+                    "created_by": "ARG CUSOLVER_VERSION",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:28:23.914769931Z",
+                    "created_by": "ARG CUTENSOR_VERSION",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:28:23.914769931Z",
+                    "created_by": "ARG NPP_VERSION",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:28:23.914769931Z",
+                    "created_by": "ARG NVJPEG_VERSION",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:28:23.914769931Z",
+                    "created_by": "ARG CUDNN_VERSION",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:28:23.914769931Z",
+                    "created_by": "ARG TRT_VERSION",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:28:23.914769931Z",
+                    "created_by": "ARG TRTOSS_VERSION",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:28:23.914769931Z",
+                    "created_by": "ARG NSIGHT_SYSTEMS_VERSION",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:28:23.914769931Z",
+                    "created_by": "ARG NSIGHT_COMPUTE_VERSION",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:28:23.914769931Z",
+                    "created_by": "ENV NCCL_VERSION=2.19.3 CUBLAS_VERSION=12.3.4.1 CUFFT_VERSION=11.0.12.1 CURAND_VERSION=10.3.4.107 CUSPARSE_VERSION=12.2.0.103 CUSOLVER_VERSION=11.5.4.101 CUTENSOR_VERSION=1.7.0.1 NPP_VERSION=12.2.3.2 NVJPEG_VERSION=12.3.0.81 CUDNN_VERSION=8.9.7.29+cuda12.2 TRT_VERSION=8.6.1.6+cuda12.0.1.011 TRTOSS_VERSION=23.11 NSIGHT_SYSTEMS_VERSION=2023.4.1.97 NSIGHT_COMPUTE_VERSION=2023.3.1.1",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:31:05.324809685Z",
+                    "created_by": "RUN |17 CUDA_VERSION=12.3.2.001 CUDA_DRIVER_VERSION=545.23.08 JETPACK_HOST_MOUNTS= NCCL_VERSION=2.19.3 CUBLAS_VERSION=12.3.4.1 CUFFT_VERSION=11.0.12.1 CURAND_VERSION=10.3.4.107 CUSPARSE_VERSION=12.2.0.103 CUSOLVER_VERSION=11.5.4.101 CUTENSOR_VERSION=1.7.0.1 NPP_VERSION=12.2.3.2 NVJPEG_VERSION=12.3.0.81 CUDNN_VERSION=8.9.7.29+cuda12.2 TRT_VERSION=8.6.1.6+cuda12.0.1.011 TRTOSS_VERSION=23.11 NSIGHT_SYSTEMS_VERSION=2023.4.1.97 NSIGHT_COMPUTE_VERSION=2023.3.1.1 /bin/sh -c /nvidia/build-scripts/installNCCL.sh  && /nvidia/build-scripts/installLIBS.sh  && /nvidia/build-scripts/installCUDNN.sh  && /nvidia/build-scripts/installTRT.sh  && /nvidia/build-scripts/installNSYS.sh  && /nvidia/build-scripts/installNCU.sh  && /nvidia/build-scripts/installCUTENSOR.sh # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T20:31:05.324809685Z",
+                    "created_by": "LABEL com.nvidia.nccl.version=2.19.3 com.nvidia.cublas.version=12.3.4.1 com.nvidia.cufft.version=11.0.12.1 com.nvidia.curand.version=10.3.4.107 com.nvidia.cusparse.version=12.2.0.103 com.nvidia.cusolver.version=11.5.4.101 com.nvidia.cutensor.version=1.7.0.1 com.nvidia.npp.version=12.2.3.2 com.nvidia.nvjpeg.version=12.3.0.81 com.nvidia.cudnn.version=8.9.7.29+cuda12.2 com.nvidia.tensorrt.version=8.6.1.6+cuda12.0.1.011 com.nvidia.tensorrtoss.version=23.11 com.nvidia.nsightsystems.version=2023.4.1.97 com.nvidia.nsightcompute.version=2023.3.1.1",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:31:05.324809685Z",
+                    "created_by": "ARG DALI_VERSION",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:31:05.324809685Z",
+                    "created_by": "ARG DALI_BUILD",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:31:05.324809685Z",
+                    "created_by": "ARG POLYGRAPHY_VERSION",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:31:05.324809685Z",
+                    "created_by": "ARG TRANSFORMER_ENGINE_VERSION",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:31:05.324809685Z",
+                    "created_by": "ENV DALI_VERSION=1.32.0 DALI_BUILD=10610166 POLYGRAPHY_VERSION=0.49.1 TRANSFORMER_ENGINE_VERSION=1.1",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:31:05.374899763Z",
+                    "created_by": "ADD docs.tgz / # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T20:31:05.47019634Z",
+                    "created_by": "RUN |21 CUDA_VERSION=12.3.2.001 CUDA_DRIVER_VERSION=545.23.08 JETPACK_HOST_MOUNTS= NCCL_VERSION=2.19.3 CUBLAS_VERSION=12.3.4.1 CUFFT_VERSION=11.0.12.1 CURAND_VERSION=10.3.4.107 CUSPARSE_VERSION=12.2.0.103 CUSOLVER_VERSION=11.5.4.101 CUTENSOR_VERSION=1.7.0.1 NPP_VERSION=12.2.3.2 NVJPEG_VERSION=12.3.0.81 CUDNN_VERSION=8.9.7.29+cuda12.2 TRT_VERSION=8.6.1.6+cuda12.0.1.011 TRTOSS_VERSION=23.11 NSIGHT_SYSTEMS_VERSION=2023.4.1.97 NSIGHT_COMPUTE_VERSION=2023.3.1.1 DALI_VERSION=1.32.0 DALI_BUILD=10610166 POLYGRAPHY_VERSION=0.49.1 TRANSFORMER_ENGINE_VERSION=1.1 /bin/sh -c echo \"/usr/local/nvidia/lib\" >> /etc/ld.so.conf.d/nvidia.conf  && echo \"/usr/local/nvidia/lib64\" >> /etc/ld.so.conf.d/nvidia.conf # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T20:31:05.47019634Z",
+                    "created_by": "ARG _LIBPATH_SUFFIX",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:31:05.47019634Z",
+                    "created_by": "ENV PATH=/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin LD_LIBRARY_PATH=/usr/local/cuda/compat/lib:/usr/local/nvidia/lib:/usr/local/nvidia/lib64 NVIDIA_VISIBLE_DEVICES=all NVIDIA_DRIVER_CAPABILITIES=compute,utility,video",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:31:05.475456849Z",
+                    "created_by": "COPY entrypoint/ /opt/nvidia/ # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T20:31:05.475456849Z",
+                    "created_by": "ENV NVIDIA_PRODUCT_NAME=CUDA",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:31:05.475456849Z",
+                    "created_by": "ENTRYPOINT [\"/opt/nvidia/nvidia_entrypoint.sh\"]",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:31:05.480150605Z",
+                    "created_by": "COPY NVIDIA_Deep_Learning_Container_License.pdf /workspace/ # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T20:46:47.60033498Z",
+                    "created_by": "RUN /bin/sh -c export DEBIAN_FRONTEND=noninteractive  && apt-get update  && apt-get install -y --no-install-recommends         build-essential         git         libglib2.0-0         less         libnl-route-3-200         libnl-3-dev         libnl-route-3-dev         libnuma-dev         libnuma1         libpmi2-0-dev         nano         numactl         openssh-client         vim         wget  && rm -rf /var/lib/apt/lists/* # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T20:46:54.739650739Z",
+                    "created_by": "ARG GDRCOPY_VERSION",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:46:54.739650739Z",
+                    "created_by": "ARG HPCX_VERSION",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:46:54.739650739Z",
+                    "created_by": "ARG RDMACORE_VERSION",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:46:54.739650739Z",
+                    "created_by": "ARG MOFED_VERSION=5.4-rdmacore39.0",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:46:54.739650739Z",
+                    "created_by": "ARG OPENUCX_VERSION",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:46:54.739650739Z",
+                    "created_by": "ARG OPENMPI_VERSION",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:46:54.739650739Z",
+                    "created_by": "ENV GDRCOPY_VERSION=2.3 HPCX_VERSION=2.16rc4 MOFED_VERSION=5.4-rdmacore39.0 OPENUCX_VERSION=1.15.0 OPENMPI_VERSION=4.1.5rc2 RDMACORE_VERSION=39.0",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:46:54.739650739Z",
+                    "created_by": "ARG TARGETARCH",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:46:54.739650739Z",
+                    "created_by": "RUN |7 GDRCOPY_VERSION=2.3 HPCX_VERSION=2.16rc4 RDMACORE_VERSION=39.0 MOFED_VERSION=5.4-rdmacore39.0 OPENUCX_VERSION=1.15.0 OPENMPI_VERSION=4.1.5rc2 TARGETARCH=amd64 /bin/sh -c cd /nvidia  && ( export DEBIAN_FRONTEND=noninteractive        && apt-get update                            && apt-get install -y --no-install-recommends              libibverbs1                                  libibverbs-dev                               librdmacm1                                   librdmacm-dev                                libibumad3                                   libibumad-dev                                ibverbs-utils                                ibverbs-providers                     && rm -rf /var/lib/apt/lists/*               && rm $(dpkg-query -L                                    libibverbs-dev                               librdmacm-dev                                libibumad-dev                            | grep \"\\(\\.so\\|\\.a\\)$\")          )                                            && ( cd opt/gdrcopy/                              && dpkg -i libgdrapi_*.deb                   )                                         && ( cp -r opt/hpcx /opt/                                         && cp etc/ld.so.conf.d/hpcx.conf /etc/ld.so.conf.d/          && ln -sf /opt/hpcx/ompi /usr/local/mpi                      && ln -sf /opt/hpcx/ucx  /usr/local/ucx                      && sed -i 's/^\\(hwloc_base_binding_policy\\) = core$/\\1 = none/' /opt/hpcx/ompi/etc/openmpi-mca-params.conf         && sed -i 's/^\\(btl = self\\)$/#\\1/'                             /opt/hpcx/ompi/etc/openmpi-mca-params.conf       )                                                         && ldconfig # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T20:46:54.739650739Z",
+                    "created_by": "ENV OPAL_PREFIX=/opt/hpcx/ompi PATH=/usr/local/mpi/bin:/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/ucx/bin",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:46:54.739650739Z",
+                    "created_by": "ENV OMPI_MCA_coll_hcoll_enable=0",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T20:46:54.759472786Z",
+                    "created_by": "COPY cuda-*.patch /tmp # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T20:51:50.119732688Z",
+                    "created_by": "RUN |7 GDRCOPY_VERSION=2.3 HPCX_VERSION=2.16rc4 RDMACORE_VERSION=39.0 MOFED_VERSION=5.4-rdmacore39.0 OPENUCX_VERSION=1.15.0 OPENMPI_VERSION=4.1.5rc2 TARGETARCH=amd64 /bin/sh -c export DEVEL=1 BASE=0  && /nvidia/build-scripts/installNCU.sh  && /nvidia/build-scripts/installCUDA.sh  && /nvidia/build-scripts/installLIBS.sh  && /nvidia/build-scripts/installNCCL.sh  && /nvidia/build-scripts/installCUDNN.sh  && /nvidia/build-scripts/installCUTENSOR.sh  && /nvidia/build-scripts/installTRT.sh  && /nvidia/build-scripts/installNSYS.sh  && if [ -f \"/tmp/cuda-${_CUDA_VERSION_MAJMIN}.patch\" ]; then patch -p0 < /tmp/cuda-${_CUDA_VERSION_MAJMIN}.patch; fi  && rm -f /tmp/cuda-*.patch # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T20:51:50.119732688Z",
+                    "created_by": "ENV LIBRARY_PATH=/usr/local/cuda/lib64/stubs:",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T21:24:29.307515957Z",
+                    "created_by": "ENV NVIDIA_PRODUCT_NAME=PyTorch",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T21:24:29.307515957Z",
+                    "created_by": "ARG NVIDIA_PYTORCH_VERSION",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T21:24:29.307515957Z",
+                    "created_by": "ARG PYTORCH_BUILD_VERSION",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T21:24:29.307515957Z",
+                    "created_by": "ENV PYTORCH_BUILD_VERSION=2.2.0a0+81ea7a4 PYTORCH_VERSION=2.2.0a0+81ea7a4 PYTORCH_BUILD_NUMBER=0 NVIDIA_PYTORCH_VERSION=23.12",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T21:24:29.307515957Z",
+                    "created_by": "LABEL com.nvidia.pytorch.version=2.2.0a0+81ea7a4",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T21:24:29.307515957Z",
+                    "created_by": "ARG TARGETARCH",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T21:24:29.307515957Z",
+                    "created_by": "ARG PYVER=3.10",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T21:24:29.307515957Z",
+                    "created_by": "ARG L4T=0",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T21:24:29.307515957Z",
+                    "created_by": "RUN |5 NVIDIA_PYTORCH_VERSION=23.12 PYTORCH_BUILD_VERSION=2.2.0a0+81ea7a4 TARGETARCH=amd64 PYVER=3.10 L4T=0 /bin/sh -c export PYSFX=`echo \"$PYVER\" | cut -c1-1` &&     export DEBIAN_FRONTEND=noninteractive &&     apt-get update &&     apt-get install -y --no-install-recommends         python$PYVER-dev         python$PYSFX         python$PYSFX-dev         python$PYSFX-distutils         python-is-python$PYSFX         autoconf         automake         libatlas-base-dev         libgoogle-glog-dev         libbz2-dev         libleveldb-dev         liblmdb-dev         libprotobuf-dev         libsnappy-dev         libtool         nasm         protobuf-compiler         pkg-config         unzip         sox         libsndfile1         libpng-dev         libhdf5-103         libhdf5-dev         gfortran         rapidjson-dev         ninja-build         libedit-dev         build-essential         patchelf      && rm -rf /var/lib/apt/lists/* # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T21:24:29.307515957Z",
+                    "created_by": "ENV PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION=python",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T21:24:33.793723021Z",
+                    "created_by": "RUN |5 NVIDIA_PYTORCH_VERSION=23.12 PYTORCH_BUILD_VERSION=2.2.0a0+81ea7a4 TARGETARCH=amd64 PYVER=3.10 L4T=0 /bin/sh -c curl -O https://bootstrap.pypa.io/get-pip.py &&     python get-pip.py &&     rm get-pip.py # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T21:24:38.513706184Z",
+                    "created_by": "RUN |5 NVIDIA_PYTORCH_VERSION=23.12 PYTORCH_BUILD_VERSION=2.2.0a0+81ea7a4 TARGETARCH=amd64 PYVER=3.10 L4T=0 /bin/sh -c pip install --no-cache-dir pip setuptools==68.2.2 &&     pip install --no-cache-dir cmake # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T21:24:39.273503786Z",
+                    "created_by": "RUN |5 NVIDIA_PYTORCH_VERSION=23.12 PYTORCH_BUILD_VERSION=2.2.0a0+81ea7a4 TARGETARCH=amd64 PYVER=3.10 L4T=0 /bin/sh -c curl \"https://gitlab-master.nvidia.com/api/v4/projects/105799/packages/generic/OpenBLAS/0.3.24-$(uname -m)/OpenBLAS-0.3.24-$(uname -m).tar.gz\" --output OpenBLAS.tar.gz &&     tar -xf OpenBLAS.tar.gz -C /usr/local/ &&     rm OpenBLAS.tar.gz # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T21:24:39.307831754Z",
+                    "created_by": "WORKDIR /opt/pytorch",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T21:24:58.16501397Z",
+                    "created_by": "COPY . . # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T21:24:58.16501397Z",
+                    "created_by": "ENV PYTHONIOENCODING=utf-8",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T21:24:58.16501397Z",
+                    "created_by": "ENV LC_ALL=C.UTF-8",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T21:24:58.16501397Z",
+                    "created_by": "ENV PIP_DEFAULT_TIMEOUT=100",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T21:25:49.352753801Z",
+                    "created_by": "RUN |5 NVIDIA_PYTORCH_VERSION=23.12 PYTORCH_BUILD_VERSION=2.2.0a0+81ea7a4 TARGETARCH=amd64 PYVER=3.10 L4T=0 /bin/sh -c pip install --no-cache-dir         numpy==1.24.4         scipy==1.11.3         \"PyYAML>=5.4.1\"         astunparse         typing_extensions         cffi         spacy         mock         tqdm         librosa==0.10.1         expecttest==0.1.3         hypothesis==5.35.1         xdoctest==1.0.2         pytest         pytest-xdist         pytest-rerunfailures         pytest-shard         pytest-flakefinder         pybind11         Cython         \"regex>=2020.1.8\"         protobuf==4.24.4 &&     if [[ $TARGETARCH = \"amd64\" ]] ; then pip install --no-cache-dir mkl==2021.1.1 mkl-include==2021.1.1 mkl-devel==2021.1.1 ;     find /usr/local/lib -maxdepth 1 -type f -regex '.*\\/lib\\(tbb\\|mkl\\).*\\.so\\($\\|\\.[0-9]*\\.[0-9]*\\)' -exec rm -v {} + ; fi # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T21:26:11.528280353Z",
+                    "created_by": "RUN |5 NVIDIA_PYTORCH_VERSION=23.12 PYTORCH_BUILD_VERSION=2.2.0a0+81ea7a4 TARGETARCH=amd64 PYVER=3.10 L4T=0 /bin/sh -c git config --global url.\"https://github\".insteadOf git://github &&     pip install --no-cache-dir notebook==6.4.10 jupyterlab==2.3.2 python-hostlist traitlets==5.9.0 &&     pip install --no-cache-dir tensorboard==2.9.0 # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T21:26:11.860487212Z",
+                    "created_by": "RUN |5 NVIDIA_PYTORCH_VERSION=23.12 PYTORCH_BUILD_VERSION=2.2.0a0+81ea7a4 TARGETARCH=amd64 PYVER=3.10 L4T=0 /bin/sh -c PATCHED_FILE=$(python -c \"from tensorboard.plugins.core import core_plugin as _; print(_.__file__)\") &&     sed -i 's/^\\( *\"--bind_all\",\\)$/\\1 default=True,/' \"$PATCHED_FILE\" &&     test $(grep '^ *\"--bind_all\", default=True,$' \"$PATCHED_FILE\" | wc -l) -eq 1 # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T21:26:11.860487212Z",
+                    "created_by": "ENV NVM_DIR=/usr/local/nvm",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T21:28:06.932474029Z",
+                    "created_by": "RUN |5 NVIDIA_PYTORCH_VERSION=23.12 PYTORCH_BUILD_VERSION=2.2.0a0+81ea7a4 TARGETARCH=amd64 PYVER=3.10 L4T=0 /bin/sh -c pip install --disable-pip-version-check --no-cache-dir git+https://github.com/cliffwoolley/jupyter_tensorboard.git@0.2.0+nv21.03  && mkdir -p $NVM_DIR  && curl -Lo- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.2/install.sh | bash  && source \"$NVM_DIR/nvm.sh\"  && nvm install 16.20.2 node  && jupyter labextension install jupyterlab_tensorboard  && jupyter serverextension enable jupyterlab  && pip install --no-cache-dir jupytext  && jupyter labextension install jupyterlab-jupytext@1.2.2  && ( cd /usr/local/share/jupyter/lab/staging       && npm prune --production )  && npm cache clean --force  && rm -rf /usr/local/share/.cache  && echo \"source $NVM_DIR/nvm.sh\" >> /etc/bash.bashrc  && mv /root/.jupyter/jupyter_notebook_config.json /usr/local/etc/jupyter/  && jupyter lab clean # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T21:28:06.966295074Z",
+                    "created_by": "COPY jupyter_notebook_config.py /usr/local/etc/jupyter/ # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T21:28:06.966295074Z",
+                    "created_by": "ENV JUPYTER_PORT=8888",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T21:28:06.966295074Z",
+                    "created_by": "ENV TENSORBOARD_PORT=6006",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T21:28:06.966295074Z",
+                    "created_by": "EXPOSE map[8888/tcp:{}]",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T21:28:06.966295074Z",
+                    "created_by": "EXPOSE map[6006/tcp:{}]",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T21:30:42.119944575Z",
+                    "created_by": "RUN |5 NVIDIA_PYTORCH_VERSION=23.12 PYTORCH_BUILD_VERSION=2.2.0a0+81ea7a4 TARGETARCH=amd64 PYVER=3.10 L4T=0 /bin/sh -c OPENCV_VERSION=4.7.0 &&     cd / &&     wget -q -O - https://github.com/opencv/opencv/archive/${OPENCV_VERSION}.tar.gz | tar -xzf - &&     cd /opencv-${OPENCV_VERSION} &&     cmake -GNinja -Bbuild -H.           -DWITH_CUDA=OFF -DWITH_1394=OFF           -DPYTHON3_PACKAGES_PATH=\"/usr/local/lib/python${PYVER}/dist-packages\"           -DBUILD_opencv_cudalegacy=OFF -DBUILD_opencv_stitching=OFF -DWITH_IPP=OFF -DWITH_PROTOBUF=OFF &&     cmake --build build --target install &&     cd modules/python/package &&     pip install --no-cache-dir --disable-pip-version-check -v . &&     rm -rf /opencv-${OPENCV_VERSION} # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T21:30:42.119944575Z",
+                    "created_by": "ENV UCC_CL_BASIC_TLS=^sharp",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T21:30:42.119944575Z",
+                    "created_by": "ENV TORCH_CUDA_ARCH_LIST=5.2 6.0 6.1 7.0 7.2 7.5 8.0 8.6 8.7 9.0+PTX",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T21:30:42.119944575Z",
+                    "created_by": "ENV PYTORCH_HOME=/opt/pytorch/pytorch",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T21:30:42.119944575Z",
+                    "created_by": "ENV CUDA_HOME=/usr/local/cuda",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T21:30:42.119944575Z",
+                    "created_by": "ENV TORCH_ALLOW_TF32_CUBLAS_OVERRIDE=1",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T21:30:42.119944575Z",
+                    "created_by": "ENV USE_EXPERIMENTAL_CUDNN_V8_API=1",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T21:31:10.925738195Z",
+                    "created_by": "RUN |5 NVIDIA_PYTORCH_VERSION=23.12 PYTORCH_BUILD_VERSION=2.2.0a0+81ea7a4 TARGETARCH=amd64 PYVER=3.10 L4T=0 /bin/sh -c mkdir -p /tmp/pip/     && cp /opt/transfer/torch*.whl /tmp/pip/.     && pip install /tmp/pip/torch*.whl     && patchelf --set-rpath '/usr/local/lib' /usr/local/lib/python3.10/dist-packages/torch/lib/libtorch_global_deps.so # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T21:31:13.308562062Z",
+                    "created_by": "RUN |5 NVIDIA_PYTORCH_VERSION=23.12 PYTORCH_BUILD_VERSION=2.2.0a0+81ea7a4 TARGETARCH=amd64 PYVER=3.10 L4T=0 /bin/sh -c pip install --no-cache-dir -v -r /opt/pytorch/pytorch/requirements.txt # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T21:36:20.592497695Z",
+                    "created_by": "RUN /bin/sh -c pip install --no-cache-dir /tmp/dist/*.whl # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T21:36:29.700258341Z",
+                    "created_by": "RUN /bin/sh -c if [ -z \"${DALI_VERSION}\" ] ; then   echo \"Not Installing DALI for L4T Build.\" ; else   export DALI_PKG_SUFFIX=\"cuda${CUDA_VERSION%%.*}0\"   && pip install --disable-pip-version-check --no-cache-dir                 --extra-index-url https://developer.download.nvidia.com/compute/redist                 --extra-index-url http://sqrl/dldata/pip-dali${DALI_URL_SUFFIX:-} --trusted-host sqrl         nvidia-dali-${DALI_PKG_SUFFIX}==${DALI_VERSION}; fi # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T21:36:29.700258341Z",
+                    "created_by": "ENV COCOAPI_VERSION=2.0+nv0.8.0",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T21:36:51.769810404Z",
+                    "created_by": "RUN /bin/sh -c export COCOAPI_TAG=$(echo ${COCOAPI_VERSION} | sed 's/^.*+n//')  && pip install --disable-pip-version-check --no-cache-dir git+https://github.com/nvidia/cocoapi.git@${COCOAPI_TAG}#subdirectory=PythonAPI # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T21:36:51.785966774Z",
+                    "created_by": "COPY singularity/ /.singularity.d/ # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T22:09:43.886646867Z",
+                    "created_by": "RUN /bin/sh -c ( cd vision && CFLAGS=\"-g0\" FORCE_CUDA=1 NVCC_APPEND_FLAGS=\"--threads 8\" pip install --no-cache-dir --no-build-isolation --disable-pip-version-check . )  && ( cd vision && cmake -Bbuild -H. -GNinja -DWITH_CUDA=1 -DCMAKE_PREFIX_PATH=`python -c 'import torch;print(torch.utils.cmake_prefix_path)'` && cmake --build build --target install && rm -rf build )  && ( cd fuser && pip install -r requirements.txt &&  python setup.py install && python setup.py clean)  && ( cd apex && CFLAGS=\"-g0\" NVCC_APPEND_FLAGS=\"--threads 8\" pip install -v --no-build-isolation --no-cache-dir --disable-pip-version-check --config-settings \"--build-option=--cpp_ext --cuda_ext --bnp --xentropy --deprecated_fused_adam --deprecated_fused_lamb --fast_multihead_attn --distributed_lamb --fast_layer_norm --transducer --distributed_adam --fmha --fast_bottleneck --nccl_p2p --peer_memory --permutation_search --focal_loss --fused_conv_bias_relu --index_mul_2d --cudnn_gbn --group_norm\" . )  && ( cd data && pip install --no-build-isolation --no-cache-dir --disable-pip-version-check --no-deps -v . && rm -rf build )  && ( cd text && export TORCHDATA_VERSION=\"$(python -c 'import torchdata; print(torchdata.__version__)')\" && pip install --no-build-isolation --no-cache-dir --disable-pip-version-check --no-deps -v . && unset TORCHDATA_VERSION )  && ( cd pytorch/third_party/onnx && pip uninstall typing -y && CMAKE_ARGS=\"-DONNX_USE_PROTOBUF_SHARED_LIBS=ON\" pip install --no-build-isolation --no-cache-dir --disable-pip-version-check . ) # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T22:10:12.197744496Z",
+                    "created_by": "RUN /bin/sh -c pip uninstall -y pillow  && cd /tmp  && git clone https://github.com/uploadcare/pillow-simd  && cd pillow-simd  && git fetch --all --tags --prune  && git checkout tags/9.5.0  && sed -i 's/DEBUG = False/DEBUG = True/' setup.py  && patch -p1 < /opt/pytorch/pil_10.0.0_CVE-2023-44271_for_pillow_simd_9.5.0.patch  && if [[ $TARGETARCH = \"amd64\" ]] ; then CC=\"cc -mavx\" pip install --no-cache-dir --disable-pip-version-check  . ; fi  && if [[ $TARGETARCH = \"arm64\" ]] ; then pip install --no-cache-dir --disable-pip-version-check  . ; fi  && rm -rf ../pillow-simd # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T22:10:14.199098079Z",
+                    "created_by": "RUN /bin/sh -c pip install --no-cache-dir --disable-pip-version-check tabulate # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T22:11:08.21794717Z",
+                    "created_by": "RUN /bin/sh -c if [ \"${L4T}\" = \"1\" ]; then     echo \"Not installing rapids for L4T build.\" ; else     find /rapids  -name \"*-Linux.tar.gz\" -exec     tar -C /usr --exclude=\"*.a\" --exclude=\"bin/xgboost\" --strip-components=1 -xvf {} \\;  && find /rapids -name \"*.whl\"     ! -name \"Pillow-*\"     ! -name \"certifi-*\"     ! -name \"protobuf-*\" -exec     pip install --no-cache-dir {} +  && pip install --no-cache-dir networkx==2.6.3  && rm $(pip show xgboost | grep Location | awk '{print $2}')/xgboost/lib/libxgboost.so; fi # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T22:11:08.327649414Z",
+                    "created_by": "WORKDIR /workspace",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T22:11:08.334661215Z",
+                    "created_by": "COPY NVREADME.md README.md # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T22:11:08.340987431Z",
+                    "created_by": "COPY docker-examples docker-examples # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T22:11:08.389512602Z",
+                    "created_by": "COPY examples examples # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T22:11:08.496183437Z",
+                    "created_by": "COPY tutorials tutorials # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T22:11:08.750058236Z",
+                    "created_by": "RUN /bin/sh -c chmod -R a+w . # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T22:11:52.372103424Z",
+                    "created_by": "RUN /bin/sh -c set -x  && URL=$(VERIFY=1 /nvidia/build-scripts/installTRT.sh | sed -n \"s/^.*\\(http.*\\)tar.*$/\\1/p\")tar  && FILE=$(wget -O - $URL | sed -n 's/^.*href=\"\\(TensorRT[^\"]*\\)\".*$/\\1/p' | egrep -v \"internal|safety\")  && wget $URL/$FILE -O - | tar -xz  && PY=$(python -c 'import sys; print(str(sys.version_info[0])+str(sys.version_info[1]))')  && pip install TensorRT-*/python/tensorrt-*-cp$PY*.whl  && pip install TensorRT-*/graphsurgeon/graphsurgeon-*.whl  && pip install TensorRT-*/uff/uff-*.whl  && mv /usr/src/tensorrt /opt  && ln -s /opt/tensorrt /usr/src/tensorrt  && rm -r TensorRT-*  && UFF_PATH=$(pip show uff | sed -n 's/Location: \\(.*\\)$/\\1/p')/uff  && sed -i 's/from tensorflow import GraphDef/from tensorflow.python import GraphDef/'     $UFF_PATH/converters/tensorflow/conversion_helpers.py  && chmod +x ${UFF_PATH}/bin/convert_to_uff.py  && ln -sf ${UFF_PATH}/bin/convert_to_uff.py /usr/local/bin/convert-to-uff # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T22:11:52.372103424Z",
+                    "created_by": "ENV PATH=/usr/local/mpi/bin:/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/ucx/bin:/opt/tensorrt/bin",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T22:12:07.517238819Z",
+                    "created_by": "RUN /bin/sh -c pip --version && python -c 'import sys; print(sys.platform)'     && pip install --no-cache-dir nvidia-pyindex     && if [ \"${L4T}\" = \"1\" ]; then pip install polygraphy; else       pip install --extra-index-url https://urm.nvidia.com/artifactory/api/pypi/sw-tensorrt-pypi/simple --no-cache-dir polygraphy==${POLYGRAPHY_VERSION}; fi     && pip install --extra-index-url http://sqrl/dldata/pip-simple --trusted-host sqrl --no-cache-dir pytorch-quantization==2.1.2 # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T22:12:08.348154206Z",
+                    "created_by": "COPY torch_tensorrt/ /opt/pytorch/torch_tensorrt/ # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T22:12:08.348154206Z",
+                    "created_by": "ARG PYVER",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T22:15:08.4213577Z",
+                    "created_by": "RUN |1 PYVER=3.10 /bin/sh -c pip install --no-cache-dir /opt/pytorch/torch_tensorrt/dist/*.whl # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T22:15:08.4213577Z",
+                    "created_by": "ENV LD_LIBRARY_PATH=/usr/local/lib/python3.10/dist-packages/torch/lib:/usr/local/lib/python3.10/dist-packages/torch_tensorrt/lib:/usr/local/cuda/compat/lib:/usr/local/nvidia/lib:/usr/local/nvidia/lib64",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T22:15:08.4213577Z",
+                    "created_by": "ENV PATH=/usr/local/lib/python3.10/dist-packages/torch_tensorrt/bin:/usr/local/mpi/bin:/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/ucx/bin:/opt/tensorrt/bin",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T22:32:09.377040698Z",
+                    "created_by": "RUN |1 PYVER=3.10 /bin/sh -c env MAX_JOBS=4 pip install flash-attn==2.0.4 # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T22:36:59.376741667Z",
+                    "created_by": "RUN |1 PYVER=3.10 /bin/sh -c if [ \"${L4T}\" = \"1\" ]; then echo \"Not installing Transformer Engine in iGPU container until Version variable is set\"; else     pip install --no-cache-dir --no-build-isolation git+https://github.com/NVIDIA/TransformerEngine.git@release_v${TRANSFORMER_ENGINE_VERSION}; fi # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T22:36:59.376741667Z",
+                    "created_by": "ENV TORCH_CUDNN_V8_API_ENABLED=1",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T22:36:59.376741667Z",
+                    "created_by": "ENV CUDA_MODULE_LOADING=LAZY",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T22:36:59.534759317Z",
+                    "created_by": "RUN |1 PYVER=3.10 /bin/sh -c ln -sf ${_CUDA_COMPAT_PATH}/lib.real ${_CUDA_COMPAT_PATH}/lib  && echo ${_CUDA_COMPAT_PATH}/lib > /etc/ld.so.conf.d/00-cuda-compat.conf  && ldconfig  && rm -f ${_CUDA_COMPAT_PATH}/lib # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T22:36:59.542074522Z",
+                    "created_by": "COPY entrypoint.d/ /opt/nvidia/entrypoint.d/ # buildkit",
+                    "comment": "buildkit.dockerfile.v0"
+               },
+               {
+                    "created": "2023-12-05T22:36:59.542074522Z",
+                    "created_by": "ARG NVIDIA_BUILD_ID",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T22:36:59.542074522Z",
+                    "created_by": "ENV NVIDIA_BUILD_ID=76438008",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T22:36:59.542074522Z",
+                    "created_by": "LABEL com.nvidia.build.id=76438008",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T22:36:59.542074522Z",
+                    "created_by": "ARG NVIDIA_BUILD_REF",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-05T22:36:59.542074522Z",
+                    "created_by": "LABEL com.nvidia.build.ref=b3f725706edbd7cc21a22384237d38b257704796",
+                    "comment": "buildkit.dockerfile.v0",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-19T19:12:39.451035387Z",
+                    "created_by": "/bin/sh -c #(nop) ENV PYTHONPYCACHEPREFIX=/.cache/python/",
+                    "comment": "FROM nvcr.io/nvidia/pytorch:23.12-py3",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2023-12-19T19:12:40.235226241Z",
+                    "created_by": "/bin/sh -c #(nop) ENV SETUPTOOLS_USE_DISTUTILS=local",
+                    "comment": "FROM feabb3d947e5",
+                    "empty_layer": true
+               },
+               {
+                    "created": "2024-01-23T20:06:39.251540008Z",
+                    "created_by": "/bin/sh -c apt update && apt install -y software-properties-common &&     add-apt-repository ppa:git-core/ppa && apt install -y     git     default-jre     ffmpeg     sox     libavdevice-dev     && rm -rf /var/lib/apt/lists/*",
+                    "comment": "FROM 178350381d29"
+               },
+               {
+                    "created": "2024-01-23T20:14:38.962201394Z",
+                    "created_by": "/bin/sh -c #(nop) COPY file:c35f5dadc156c24ae3ddc7ca4db3b9562e6997c3cc15be25f806e1bbbff63be8 in /install_torchaudio_latest.sh ",
+                    "comment": "FROM 93d8cf3657f6"
+               },
+               {
+                    "created": "2024-01-23T20:23:13.431082941Z",
+                    "created_by": "/bin/sh -c /bin/bash /install_torchaudio_latest.sh",
+                    "comment": "FROM 5a1cc7e4c627"
+               },
+               {
+                    "created": "2024-01-23T20:27:01.063907321Z",
+                    "created_by": "/bin/sh -c git config --global push.autoSetupRemote true",
+                    "comment": "FROM 3c7aced67efa"
+               },
+               {
+                    "created": "2024-01-23T20:31:02.915793037Z",
+                    "created_by": "/bin/sh -c git config --global push.default current",
+                    "comment": "FROM babf9d137a90"
+               },
+               {
+                    "created": "2024-01-26T20:08:02.934491686Z",
+                    "created_by": "/bin/sh -c #(nop) ADD file:964dbfe8c02bf68157429a867fa121e532d2753fcb6e3fa879abe8de9ee395e2 in /cneuromax/pyproject.toml ",
+                    "comment": "FROM 0b5d7823dce9"
+               },
+               {
+                    "created": "2024-01-26T20:16:44.943406592Z",
+                    "created_by": "/bin/sh -c pip install --no-cache-dir -e /cneuromax     && pip uninstall -y cneuromax",
+                    "comment": "FROM e0b9634f0bfb"
+               }
+          ],
+          "NamesHistory": [
+               "docker.io/cneuromod/cneuromax:gen_transfer"
+          ]
+     }
+]

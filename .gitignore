@@ -1,0 +1,11 @@
+/containers/cneuromax-gen_transfer.tar.gz
+document_source/*.aux
+document_source/*.bbl
+document_source/*.blg
+document_source/*.fdb_latexmk
+document_source/*.fls
+document_source/*.log
+document_source/*.out
+document_source/*.synctex.gz
+document_source/*.toc
+document_source/paper.pdf
